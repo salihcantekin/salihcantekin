@@ -2,7 +2,7 @@
 
 # Salih Cantekin
 
-**Lead Developer · Software Architect · Microsoft MVP**
+**Tech Lead · Software Architect · Microsoft MVP**
 
 Building high-performance .NET systems, scalable cloud architectures, and open-source developer tools.
 
