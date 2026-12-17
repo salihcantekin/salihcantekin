@@ -101,7 +101,7 @@ A free, open studio built from scratch in Rust as a lighter alternative to OBS. 
 <p>
   <a href="https://github.com/salihcantekin/rbs/releases"><b>Download</b></a> ·
   <a href="https://salihcantekin.github.io/rbs/">Website</a> ·
-  <a href="https://salihcantekin.com/posts/rbs-rust-ile-yazilmis-yayin-studyosu-obs-farklari/">What it does differently from OBS</a> ·
+  <a href="https://salihcantekin.com/posts/rbs-rust-streaming-studio-what-it-does-differently-from-obs/">What it does differently from OBS</a> ·
   <a href="https://github.com/salihcantekin/rbs"><b>GitHub</b></a>
 </p>
 
