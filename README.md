@@ -11,6 +11,7 @@ Building high-performance .NET systems, scalable cloud architectures, and open-s
   <a href="https://dometrain.com/author/salih-cantekin/"><img src="https://img.shields.io/badge/Dometrain-Course%20Instructor-7C3AED?style=flat-square" alt="Dometrain Instructor" /></a>
   <img src="https://img.shields.io/badge/Microsoft-MVP-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft MVP" />
   <a href="https://ruviodb.com"><img src="https://img.shields.io/badge/Creator%20of-Ruvio-DE5833?style=flat-square&logo=rust&logoColor=white" alt="Creator of Ruvio" /></a>
+  <a href="https://github.com/salihcantekin/rbs"><img src="https://img.shields.io/badge/Creator%20of-RBS-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Creator of RBS" /></a>
   <img src="https://img.shields.io/badge/Focus-Performance%20%26%20Architecture-1E293B?style=flat-square" alt="Focus" />
 </p>
 
@@ -80,6 +81,46 @@ redis-cli ping
 
 ---
 
+## Also Building: RBS
+
+<table>
+<tr>
+<td valign="top">
+
+### [RBS](https://github.com/salihcantekin/rbs) (Rust Broadcasting Software), a lightweight studio for live streaming and recording
+
+A free, open studio built from scratch in Rust as a lighter alternative to OBS. Scenes, a real mixer, hardware encoding, several outputs at once and remote control are built in, and a feature you do not use costs nothing.
+
+- **Idle costs nothing:** hidden browser, media and capture sources sleep and wake in about 100 ms
+- **One encode, many destinations:** RTMP, RTMPS and SRT to several platforms, plus a vertical second canvas from the same sources
+- **Made for the edit:** separate files per source, markers, and export to Final Cut Pro and DaVinci Resolve projects
+- **Pro audio built in:** gate, noise suppression, compressor, EQ, limiter, ducker, EBU R128 loudness and multi-track recording
+- **AI and hardware control:** a local MCP server for Claude, Cursor and VS Code, a Stream Deck plugin and an open control API
+- **Moving from OBS:** import your scene collections, profiles and hotkeys
+
+<p>
+  <a href="https://github.com/salihcantekin/rbs/releases"><b>Download</b></a> ·
+  <a href="https://salihcantekin.github.io/rbs/">Website</a> ·
+  <a href="https://salihcantekin.com/posts/rbs-rust-streaming-studio-what-it-does-differently-from-obs/">What it does differently from OBS</a> ·
+  <a href="https://github.com/salihcantekin/rbs"><b>GitHub</b></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/status-beta-orange?style=flat-square" alt="Beta" />
+  <img src="https://img.shields.io/badge/Windows%20%7C%20macOS-555?style=flat-square" alt="Windows and macOS" />
+  <img src="https://img.shields.io/badge/License-GPL--3.0-1E293B?style=flat-square" alt="GPL-3.0" />
+  <a href="https://github.com/salihcantekin/rbs/stargazers"><img src="https://img.shields.io/github/stars/salihcantekin/rbs?style=flat-square&logo=github&label=Stars" alt="GitHub stars" /></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/salihcantekin/rbs"><img src="https://raw.githubusercontent.com/salihcantekin/rbs/main/docs/media/main-window-dark.png" alt="The RBS studio window" width="760" /></a></p>
+
+---
+
 ## About
 
 I help teams design and deliver **enterprise-grade .NET software** — from performance-critical backends to cloud-native architectures on Azure. My work spans consulting through [Higgs Digital](https://higgs.digital), open-source libraries used in production, and technical education for developers who want to go beyond CRUD.
@@ -91,7 +132,7 @@ I help teams design and deliver **enterprise-grade .NET software** — from perf
 | **Performance** | Zero-allocation patterns, profiling, SIMD, memory-mapped I/O, source generators |
 | **Architecture** | Microservices, CQRS, event-driven systems, domain modeling, modernization |
 | **Cloud** | Azure, CI/CD, observability, cost optimization, production reliability |
-| **Systems** | Rust, in-memory databases ([Ruvio](https://ruviodb.com)), GPU-accelerated tooling, cross-platform desktop utilities |
+| **Systems** | Rust, in-memory databases ([Ruvio](https://ruviodb.com)), live streaming software ([RBS](https://github.com/salihcantekin/rbs)), GPU-accelerated tooling, cross-platform desktop utilities |
 
 ---
 
@@ -191,7 +232,7 @@ Privacy-focused, cross-platform screen region sharing. GPU-accelerated capture f
 </tr>
 </table>
 
-**Also:** [Ruvio](https://github.com/salihcantekin/ruvio) · [InputReader](https://github.com/salihcantekin/InputReader) · [TechBuddy.Extensions](https://github.com/TechBuddyTR/TechBuddy.Extensions)
+**Also:** [Ruvio](https://github.com/salihcantekin/ruvio) · [RBS](https://github.com/salihcantekin/rbs) · [InputReader](https://github.com/salihcantekin/InputReader) · [TechBuddy.Extensions](https://github.com/TechBuddyTR/TechBuddy.Extensions)
 
 ---
 
